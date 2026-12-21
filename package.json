@@ -1,0 +1,6 @@
+{
+ "name":"logstream-analyzer","version":"0.1.0","private":true,"type":"module",
+ "description":"Bounded-memory event-time NDJSON analytics and SLO alerting",
+ "engines":{"node":">=22"},
+ "scripts":{"test":"node --test","analyze":"node src/cli.js"}
+}
